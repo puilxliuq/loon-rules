@@ -1,0 +1,39 @@
+#!name = HTTPDNS拦截器
+#!desc = 拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。
+#!author = ALITA
+#!tag = 去广告
+#!system = iOS,iPadOS
+
+[Rule]
+DOMAIN,httpdns.alicdn.com,REJECT
+DOMAIN,httpdns.aliyuncs.com,REJECT
+DOMAIN,httpdns.bytedance.com,REJECT
+DOMAIN,httpdns.toutiao.com,REJECT
+DOMAIN,httpdns.snssdk.com,REJECT
+DOMAIN,httpdns.ixigua.com,REJECT
+DOMAIN,httpdns.pinduoduo.com,REJECT
+DOMAIN,httpdns.yangkeduo.com,REJECT
+DOMAIN,httpdns.baidu.com,REJECT
+DOMAIN,httpdns.jd.com,REJECT
+DOMAIN,httpdns.qq.com,REJECT
+DOMAIN,httpdns.weixin.qq.com,REJECT
+DOMAIN,httpdns.wechat.com,REJECT
+DOMAIN,httpdns.163.com,REJECT
+DOMAIN,httpdns.netease.com,REJECT
+DOMAIN,httpdns.meituan.com,REJECT
+DOMAIN,httpdns.dianping.com,REJECT
+DOMAIN,httpdns.kuaishou.com,REJECT
+DOMAIN,httpdns.gifshow.com,REJECT
+DOMAIN,httpdns.bilibili.com,REJECT
+DOMAIN,httpdns.zhihu.com,REJECT
+DOMAIN,httpdns.weibo.com,REJECT
+DOMAIN,httpdns.weibo.cn,REJECT
+DOMAIN,httpdns.xiaohongshu.com,REJECT
+DOMAIN,httpdns.taobao.com,REJECT
+DOMAIN,httpdns.tmall.com,REJECT
+DOMAIN,httpdns.alipay.com,REJECT
+DOMAIN,httpdns.didi.com,REJECT
+DOMAIN,httpdns.didiglobal.com,REJECT
+DOMAIN,httpdns.amap.com,REJECT
+DOMAIN,httpdns.gaode.com,REJECT
+DOMAIN-SUFFIX,httpdns.com,REJECT
