@@ -1,0 +1,10 @@
+#!name = 虎扑开屏广告过滤
+#!desc = 清空 goblin 接口返回的广告列表，App 立即进入不等待超时。脚本源自 akaagiao1，适配任意版本号。
+#!author = akaagiao1
+#!homepage = https://github.com/akaagiao1/quantumult-x-scripts
+
+[Script]
+http-response ^https:\/\/goblin\.hupu\.com\/3\/\d+\.\d+\.\d+\/interfaceAd\/getOther\/(?:v3|batch)(?:\?|$) script-path=https://raw.githubusercontent.com/puilxliuq/loon-rules/main/hupu-ad.js, requires-body=true, tag=虎扑开屏过滤
+
+[MitM]
+hostname = goblin.hupu.com
