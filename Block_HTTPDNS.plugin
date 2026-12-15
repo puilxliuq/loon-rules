@@ -220,8 +220,6 @@ URL-REGEX, "^http:\/\/\[[0-9a-fA-F:]+\]:\d+\/httpdns\/", REJECT
 
 DOMAIN, httpdns.zybang.com, REJECT
 
-DOMAIN, dnspod.meituan.httpdns.qcloud.com, REJECT
-DOMAIN, dnspod.meituan.httpdns.start.qcloud.com, REJECT
 DOMAIN, httpdns.volcengineapi.com, REJECT
 DOMAIN, httpdns.yunxinfw.com, REJECT
 DOMAIN, resolvers-cn.httpdns.aliyuncs.com, REJECT
