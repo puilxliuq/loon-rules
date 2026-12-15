@@ -160,7 +160,6 @@ DOMAIN, httpdns.ocloud.oppomobile.com, REJECT
 
 DOMAIN, cdndns.kwd.inkuai.com, REJECT
 DOMAIN, hdns.k-dyn.com, REJECT
-DOMAIN, kuaishou.httpdns.pro, REJECT
 DOMAIN, httpdns.kwd.inkuai.com, REJECT
 DOMAIN, apidns.kwd.inkuai.com, REJECT
 DOMAIN, apidns-js.kwd.inkuai.com, REJECT
@@ -220,16 +219,6 @@ URL-REGEX, "^http:\/\/\[[0-9a-fA-F:]+\]:\d+\/httpdns\/", REJECT
 
 DOMAIN, httpdns.zybang.com, REJECT
 
-DOMAIN, httpdns.volcengineapi.com, REJECT
-DOMAIN, httpdns.yunxinfw.com, REJECT
-DOMAIN, resolvers-cn.httpdns.aliyuncs.com, REJECT
-DOMAIN-SUFFIX, httpdns.pro, REJECT
-IP-CIDR, 180.76.76.112/32, REJECT, no-resolve
-IP-CIDR, 180.76.76.220/32, REJECT, no-resolve
-IP-CIDR, 182.254.116.117/32, REJECT, no-resolve
-IP-CIDR, 182.254.118.119/32, REJECT, no-resolve
-IP-CIDR, 202.90.108.13/32, REJECT, no-resolve
-IP-CIDR, 202.90.110.46/32, REJECT, no-resolve
 
 [Rewrite]
 request if ${url} ~= /^https?:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/http\/urlConfig\.do$/i then reject_dict(200)
