@@ -1,17 +1,7 @@
-# ================================================================
-# Didi.lpx —— 滴滴出行去广告（Loon 插件）
-# 来源：aoomee/Loon-Adblock（plugins/Didi.lpx，上游更新 2026-12-07；并入本仓库 2026-12-08）
-# 注意：需开启 MITM 并信任证书才生效。
-# ================================================================
-
-#!name=滴滴出行去广告
-#!desc=移除滴滴出行开屏、弹窗、首页及个人中心推广内容。
-#!author=树先生
-#!homepage=https://github.com/aoomee/Loon-Adblock
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/DiDi.png
-#!tag=去广告
-#!date=2026-12-07
-#!loon_version=3.2.1
+#!name = 滴滴出行
+#!desc = 给你一个干净的坐车体验
+#!author = 树先生
+#!icon = https://github.com/ishowshu/loon/raw/refs/heads/main/icon/didi.png
 
 [Rule]
 AND,((DEST-PORT,25641),(PROTOCOL,TCP)),REJECT
