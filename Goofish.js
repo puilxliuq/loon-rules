@@ -1,6 +1,3 @@
-// Goofish.js —— vendored 到 IU19930516YPF/Loon-AdBlock
-// 来源：ishowshu/qx script/goofish.js（main 分支 2026-12-08 拉取）
-// 并入本仓库：2026-12-08；与拉取时原版一致，未做修改。MD5: 7dd87a80e4699f1cb403dd59772884b4
 //  2026-10-24
 //  树先生
 //  当前文件内容仅供个人学习和研究使用，若使用过程中发生任何问题概不负责
